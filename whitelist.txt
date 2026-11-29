@@ -107,3 +107,4 @@ Crusader_Pug,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup
 Xeravax,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:emtavatar:truavatar:avatar:developer:rooftop_vip:rooftop_staff
 ༒sᴇʀᴇɴɪᴛʏ༒,station:avatar
 Finn3y,station:avatar
+polarsaucer,station:avatar

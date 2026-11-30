@@ -108,3 +108,4 @@ Xeravax,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forc
 ༒sᴇʀᴇɴɪᴛʏ༒,station:avatar
 Finn3y,station:avatar
 polarsaucer,station:avatar
+shinybub,station:avatar

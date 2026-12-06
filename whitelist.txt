@@ -69,7 +69,7 @@ markush31,station:avatar:truavatar:forcestation:emtavatar
 Autisti©_alex,station:avatar
 Tomoko2252,station:avatar
 Gardn_of_hope,station:avatar
-Monfire,station:avatar
+Monfire,station:avatar:truavatar
 Miss-raven,station:avatar
 Darkdemonwolf46,station:avatar
 Frye215,station:avatar

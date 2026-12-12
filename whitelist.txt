@@ -27,7 +27,7 @@ Missing Spartan,station:avatar
 ReleaseOfTheID,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:emtavatar:developer:rooftop_staff
 fluff․-․,station:avatar
 _Dom_12,station:avatar
-GalacticAlyssa,station:avatar:emtavatar:truavatar:forcestation:forceavatar
+GalacticAlyssa,station:avatar:emtavatar:truavatar:forcestation:forceavatar:developer:forceunapproved
 vrprodude25,station:avatar
 Izuna-chan,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:developer:rooftop_vip:rooftop_staff
 Larajanc,station:avatar

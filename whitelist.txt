@@ -99,7 +99,6 @@ Lankymonster44,station:avatar
 KingNothing8675,station:avatar
 gevs,station:avatar
 will․723253,station:avatar:emtavatar
-Ionicka,station:avatar
 NexyQueen_,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:emtavatar:truavatar:avatar:developer:rooftop_staff
 RisCooker,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:rooftop_vip:rooftop_staff
 PastelPugie,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:emtavatar:truavatar:avatar:rooftop_staff
@@ -110,3 +109,4 @@ shinybub,station:avatar
 Jinx420_,station:avatar
 JHester,station:avatar
 ༒sᴇʀᴇɴɪᴛʏ༒,station:avatar
+Ionicka,station:avatar

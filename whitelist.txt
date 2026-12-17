@@ -39,12 +39,12 @@ Scorch․,station:avatar
 Queen_Crystal,forcestation:station:avatar:emtavatar:forceemtavatar:truavatar
 Airez1x,pickup:station:avatar:truavatar
 Chibi1331,station:avatar:truavatar:forcetruavatar:developer:forceunapproved
-Dr Nox,forcestation:station:avatar:truavatar:developer:forceunapproved
+Dr Nox,jrhost:station:avatar:truavatar:developer:forceunapproved
 PhilippeblaisQC,station:avatar
 philippeblais,station:avatar
 -SleepyRuby-,station:avatar
 Veiled Atlas,station:avatar
-blitzleaf,forcestation:station:avatar:emtavatar
+blitzleaf,jrhost:station:avatar:emtavatar
 HoneyBonVR,station:avatar
 Marshmallellow,station:avatar
 MeeshaLeeToki,station:avatar
@@ -54,7 +54,7 @@ Robin004,station:avatar
 Viper680,station:avatar
 Keir925,station:avatar
 MissJaded,station:avatar
-BurnTheWitch,forcestation:station:avatar
+BurnTheWitch,jrhost:station:avatar
 Scrafteur,station:avatar
 Lightning_Sana,station:avatar
 ozan1,station:avatar
@@ -72,7 +72,7 @@ Monfire,station:avatar:truavatar
 Miss-raven,station:avatar
 Darkdemonwolf46,station:avatar
 Frye215,station:avatar
-Phoenix's scout,forcestation:station:avatar
+Phoenix's scout,jrhost:station:avatar
 _ALTAİR_,station:avatar:forcestation:truavatar:emtavatar:jotm
 Lennonade,station:avatar
 WhimsyJester,station:avatar

@@ -1,14 +1,14 @@
 Roger_FireFox,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:emtavatar:rooftop_staff
 DesignedDino,station:avatar
 MorningKing,station:avatar
-Mooshrooum,host:station:avatar:emtavatar:forceemtavatar
+Mooshrooum,host:forcestation:station:avatar:emtavatar:forceemtavatar
 DivineLiberty,station:avatar:rooftop_vip
 MUDDKING,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:rooftop_vip:rooftop_staff
 oldfoxy33,station:avatar
 SleepyLuLuu,station:avatar
 TheGamingExite,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host
 NiikoTransMtf,station:avatar
-Amaya_VR,host:station:avatar:emtavatar:forcestation:truavatar
+Amaya_VR,host:forcestation:station:avatar:emtavatar:truavatar
 MINNINGking,station:avatar:rooftop_vipplus
 Mister Chop,rooftop_vipplus
 Koda White Wolf,station:avatar
@@ -36,7 +36,7 @@ Tycoon11112,station:avatar
 Lordthomas11,station:avatar
 Kyri³,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:emtavatar:avatar:truavatar:rooftop_vip:rooftop_staff
 Scorch․,station:avatar
-Queen_Crystal,host:station:avatar:emtavatar:forceemtavatar:forcestation:truavatar
+Queen_Crystal,host:forcestation:station:avatar:emtavatar:forceemtavatar:truavatar
 Airez1x,pickup:station:avatar:truavatar
 Chibi1331,station:avatar:truavatar:forcetruavatar:developer:forceunapproved
 Dr Nox,jrhost:forcestation:station:avatar:truavatar:developer:forceunapproved
@@ -60,7 +60,7 @@ Lightning_Sana,station:avatar
 ozan1,station:avatar
 Yutomi,station:avatar
 Vampxx_wrld_1,station:avatar:forcestation:truavatar:emtavatar
-Voidlilly,host:station:avatar:emtavatar:truavatar:rooftop_vip
+Voidlilly,host:forcestation:station:avatar:emtavatar:truavatar:rooftop_vip
 Dragoblaze25,station:avatar
 Dragoblaze254,station:avatar
 ValentineRose20,station:avatar
@@ -78,7 +78,7 @@ Lennonade,station:avatar
 WhimsyJester,station:avatar
 Mr_hades,station:avatar
 Saryian,station:avatar:rooftop_vipplus
-FluffalEevee,host:pickup:station:avatar:emtavatar:rooftop_vip:rooftop_staff
+FluffalEevee,host:forcestation:pickup:station:avatar:emtavatar:rooftop_vip:rooftop_staff
 sᴀɴɢʜᴇɪʟɪ~,station:avatar
 MrSonic38,station:avatar
 DovahkiinXP,station:avatar

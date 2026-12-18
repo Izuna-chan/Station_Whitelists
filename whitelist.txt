@@ -60,7 +60,7 @@ Lightning_Sana,station:avatar
 ozan1,station:avatar
 Yutomi,station:avatar
 Vampxx_wrld_1,station:avatar:forcestation:truavatar:emtavatar
-Voidlilly,host:forcestation:station:avatar:emtavatar:truavatar:rooftop_vip
+Voidlilly,host:forcestation:pickup:station:avatar:emtavatar:truavatar:rooftop_vip
 Dragoblaze25,station:avatar
 Dragoblaze254,station:avatar
 ValentineRose20,station:avatar
@@ -104,9 +104,9 @@ RisCooker,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:fo
 PastelPugie,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:emtavatar:truavatar:avatar:rooftop_staff
 Xeravax,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:emtavatar:truavatar:avatar:developer:rooftop_vip:rooftop_staff
 Finn3y,station:avatar
-polarsaucer,station:avatar
 shinybub,station:avatar
 Jinx420_,station:avatar
 JHester,station:avatar
 ༒sᴇʀᴇɴɪᴛʏ༒,station:avatar
 Ionicka,station:avatar
+polarsaucer,station:avatar

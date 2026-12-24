@@ -38,7 +38,7 @@ Kyri³,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:force
 Scorch․,station:avatar
 Queen_Crystal,host:forcestation:station:avatar:emtavatar:trainer:forceemtavatar:truavatar
 Airez1x,pickup:station:avatar:truavatar
-Chibi1331,station:avatar:truavatar:forcetruavatar:developer:forceunapproved
+Chibi1331,station:avatar:truavatar:trainer:forcetruavatar:developer:forceunapproved
 Dr Nox,jrhost:forcestation:station:avatar:truavatar:developer:forceunapproved
 PhilippeblaisQC,station:avatar
 philippeblais,station:avatar

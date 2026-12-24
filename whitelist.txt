@@ -29,7 +29,7 @@ fluff․-․,station:avatar
 _Dom_12,station:avatar
 GalacticAlyssa,station:avatar:emtavatar:truavatar:jrtrainer:forcestation:forceavatar:developer:forceunapproved
 vrprodude25,station:avatar
-Izuna-chan,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:developer:rooftop_vip:rooftop_staff
+Izuna-chan,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:developer:rooftop_vip:rooftop_staff:deputysheriff
 Larajanc,station:avatar
 Chippie_poi,station:avatar
 Tycoon11112,station:avatar

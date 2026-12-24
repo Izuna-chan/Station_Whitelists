@@ -8,7 +8,7 @@ oldfoxy33,station:avatar
 SleepyLuLuu,station:avatar
 TheGamingExite,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:founder
 NiikoTransMtf,station:avatar
-Amaya_VR,host:forcestation:station:avatar:emtavatar:truavatar
+Amaya_VR,host:forcestation:station:avatar:emtavatar:media:truavatar
 MINNINGking,station:avatar:rooftop_vipplus
 Mister Chop,rooftop_vipplus
 Koda White Wolf,station:avatar
@@ -34,9 +34,9 @@ Larajanc,station:avatar
 Chippie_poi,station:avatar
 Tycoon11112,station:avatar
 Lordthomas11,station:avatar
-Kyri³,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:emtavatar:trainer:avatar:truavatar:rooftop_vip:rooftop_staff
+Kyri³,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:emtavatar:trainer:media:avatar:truavatar:rooftop_vip:rooftop_staff
 Scorch․,station:avatar
-Queen_Crystal,host:forcestation:station:avatar:emtavatar:trainer:forceemtavatar:truavatar
+Queen_Crystal,host:forcestation:station:avatar:emtavatar:trainer:forceemtavatar:media:truavatar
 Airez1x,pickup:station:avatar:truavatar
 Chibi1331,station:avatar:truavatar:trainer:forcetruavatar:developer:forceunapproved
 Dr Nox,jrhost:forcestation:station:avatar:truavatar:developer:forceunapproved
@@ -59,13 +59,13 @@ Scrafteur,station:avatar
 Lightning_Sana,station:avatar
 ozan1,station:avatar
 Yutomi,station:avatar
-Vampxx_wrld_1,station:avatar:forcestation:truavatar:emtavatar
+Vampxx_wrld_1,station:avatar:media:forcestation:truavatar:emtavatar
 Voidlilly,host:forcestation:pickup:station:avatar:emtavatar:truavatar:rooftop_vip
 Dragoblaze25,station:avatar
 Dragoblaze254,station:avatar
 ValentineRose20,station:avatar
 trueysmir996,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:truavatar:jrtrainer:rooftop_staff
-markush31,station:avatar:truavatar:forcestation:emtavatar
+markush31,station:avatar:truavatar:media:forcestation:emtavatar
 Tomoko2252,station:avatar
 Gardn_of_hope,station:avatar
 Monfire,station:avatar:truavatar
@@ -73,7 +73,7 @@ Miss-raven,station:avatar
 Darkdemonwolf46,station:avatar
 Frye215,station:avatar
 Phoenix's scout,jrhost:forcestation:station:avatar
-_ALTAİR_,station:avatar:forcestation:truavatar:emtavatar
+_ALTAİR_,station:avatar:media:forcestation:truavatar:emtavatar
 Lennonade,station:avatar
 WhimsyJester,station:avatar
 Mr_hades,station:avatar
@@ -82,13 +82,13 @@ FluffalEevee,host:forcestation:pickup:station:avatar:emtavatar:rooftop_vip:rooft
 sᴀɴɢʜᴇɪʟɪ~,station:avatar
 MrSonic38,station:avatar
 DovahkiinXP,station:avatar
-vylant,station:avatar:emtavatar:trainer:forceemtavatar:forcestation:truavatar
+vylant,station:avatar:emtavatar:trainer:forceemtavatar:media:forcestation:truavatar
 Duran․,station:avatar
 SmolBeannn,station:avatar
 YingShan,station:avatar
 ༺༒ŔʊŝᴋBė₳ʂƬ༒༻,station:avatar
 Ρacifisť,station:avatar
-GhoulistShowmen,station:avatar:forcestation:truavatar:emtavatar
+GhoulistShowmen,station:avatar:media:forcestation:truavatar:emtavatar
 Павелъ,station:avatar
 LuminousLumi22,station:avatar
 Sukadia,station:avatar
@@ -99,10 +99,10 @@ Lankymonster44,station:avatar
 KingNothing8675,station:avatar
 gevs,station:avatar
 will․723253,station:avatar:emtavatar
-NexyQueen_,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:emtavatar:trainer:truavatar:avatar:developer:rooftop_staff:sheriff
+NexyQueen_,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:emtavatar:trainer:truavatar:media:avatar:developer:rooftop_staff:sheriff
 RisCooker,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:jrtrainer:rooftop_vip:rooftop_staff
-PastelPugie,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:emtavatar:trainer:truavatar:avatar:rooftop_staff
-Xeravax,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:emtavatar:trainer:truavatar:avatar:developer:rooftop_vip:rooftop_staff:captain
+PastelPugie,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:emtavatar:trainer:truavatar:media:avatar:rooftop_staff
+Xeravax,staff:forcestation:forceavatar:forcetruavatar:forceemtavatar:pickup:forceunapproved:rooftop_announce:rooftop_staffplus:forceitempickup:host:emtavatar:trainer:truavatar:media:avatar:developer:rooftop_vip:rooftop_staff:captain
 Finn3y,station:avatar
 shinybub,station:avatar
 Jinx420_,station:avatar

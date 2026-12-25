@@ -79,7 +79,7 @@ WhimsyJester,station:avatar
 Mr_hades,station:avatar
 Saryian,station:avatar:rooftop_vipplus
 FluffalEevee,host:forcestation:pickup:station:avatar:emtavatar:rooftop_vip:rooftop_staff
-sᴀɴɢʜᴇɪʟɪ~,station:avatar
+ᴋɪᴛʙᴀsʜᴇᴅ,station:avatar
 MrSonic38,station:avatar
 DovahkiinXP,station:avatar
 vylant,station:avatar:emtavatar:trainer:forceemtavatar:media:forcestation:truavatar

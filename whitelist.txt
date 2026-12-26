@@ -109,5 +109,5 @@ Jinx420_,station:avatar
 JHester,station:avatar
 ༒sᴇʀᴇɴɪᴛʏ༒,station:avatar:emtavatar:rooftop_vip:jotm
 Ionicka,station:avatar
-polarsaucer,station:avatar
+polarsaucer,station:avatar:rooftop_vip
 Autisti©_alex,station:avatar
